@@ -1,0 +1,79 @@
+html{
+    background-color: blanchedalmond;
+}
+body{
+    margin: 0px;
+}
+header {
+    text-align: center;
+    background-color: rgba(163, 243, 138, 0.568);
+    padding: 10px  15px;
+    position: fixed;
+    width: 100%;
+}
+header img{
+    height: 200px;
+    width: 300px
+}
+nav a{
+    font-family: Audiowide;
+    background-color:  rgba(243, 242, 154, 0.568);
+    padding: 5px 15px;
+    color: rgb(66, 34, 4);
+    text-decoration: none;
+    border-radius: 20px 20px 0px 0px;
+    transition: 1s;
+    font-size: 20px;
+}
+nav a:hover{
+    color:  rgba(163, 243, 138, 0.568);
+    background-color:  rgba(163, 243, 138, 0.568);
+    border-radius: 30px 30px 0px 0px;
+    box-shadow: 3px 5px 5px 5px rgb(128, 87, 0);
+    padding: 7px 20px;
+    transition: 0,5s;
+}
+.home{
+    background-image: url(wine.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 800px;
+    padding-top: 50px;
+}
+.deskripsiHome{
+    width: 40%;
+    font-size: 20px;
+    background-size: cover;
+    padding-top: 50px;
+    margin-left: 90px;
+    & h3{
+        color: rgb(0, 0, 0);
+        background-color: rgb(128, 87, 0);
+        padding: 10px 10px;
+        border-radius: 10px;
+    }
+    & p{
+        color: rgb(128, 87, 0);
+        background-color: rgba(255, 224, 189, 0.719);
+        padding: 10px 10px;
+        border-radius: 10px;
+    }
+    & h1{
+        color:rgb(250, 248, 248);
+    }
+}
+.deskripsiHome a{
+    text-decoration: none;
+    color: rgb(219, 200, 177);
+    background-color: rgb(128, 87, 0);
+    padding: 10px 10px;
+    border-radius: 10px 10px 10px 10px;
+    transition: 0.5s;
+}
+.deskripsiHome a:hover{
+    box-shadow: 0px 0px 5px 10px;
+    transition: 0,5;
+}
+.containerAbout img{
+    height: 600px;
+}
